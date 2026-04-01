@@ -1,0 +1,938 @@
+[
+  {
+    "id": 1,
+    "category": "DB",
+    "subcategory": "관계 데이터 모델",
+    "term": "Attribute (속성)",
+    "definition": "릴레이션의 각 열(Column), 파일 구조상 데이터 필드",
+    "priority": "high"
+  },
+  {
+    "id": 2,
+    "category": "DB",
+    "subcategory": "관계 데이터 모델",
+    "term": "Tuple (튜플) = Record",
+    "definition": "릴레이션의 각 행(Row), 중복값 포함 가능",
+    "priority": "high"
+  },
+  {
+    "id": 3,
+    "category": "DB",
+    "subcategory": "관계 데이터 모델",
+    "term": "Cardinality (카디널리티)",
+    "definition": "튜플의 수, 데이터 집합 내 고유한 값의 총 개수",
+    "priority": "high"
+  },
+  {
+    "id": 4,
+    "category": "DB",
+    "subcategory": "관계 데이터 모델",
+    "term": "Degree (차수)",
+    "definition": "릴레이션에 포함된 속성의 수",
+    "priority": "high"
+  },
+  {
+    "id": 5,
+    "category": "DB",
+    "subcategory": "관계 데이터 모델",
+    "term": "Domain (도메인)",
+    "definition": "하나의 속성이 가질 수 있는 값들의 집합",
+    "priority": "high"
+  },
+  {
+    "id": 6,
+    "category": "DB",
+    "subcategory": "관계 데이터 모델",
+    "term": "Relation Instance (릴레이션 인스턴스)",
+    "definition": "특정 시점의 릴레이션에 들어있는 실제 데이터 집합 (= Relation Extension)",
+    "priority": "high"
+  },
+  {
+    "id": 7,
+    "category": "DB",
+    "subcategory": "관계 데이터 모델",
+    "term": "Relation Schema (릴레이션 스키마)",
+    "definition": "DB 구조/제약 조건 명세 - 이름, 속성, 타입 등 정의",
+    "priority": "medium"
+  },
+  {
+    "id": 8,
+    "category": "DB",
+    "subcategory": "SQL 집합 연산자",
+    "term": "UNION",
+    "definition": "중복 행 제거 합집합",
+    "priority": "high"
+  },
+  {
+    "id": 9,
+    "category": "DB",
+    "subcategory": "SQL 집합 연산자",
+    "term": "UNION ALL",
+    "definition": "중복행 포함 합집합",
+    "priority": "high"
+  },
+  {
+    "id": 10,
+    "category": "DB",
+    "subcategory": "SQL 집합 연산자",
+    "term": "INTERSECT",
+    "definition": "교집합",
+    "priority": "high"
+  },
+  {
+    "id": 11,
+    "category": "DB",
+    "subcategory": "SQL 집합 연산자",
+    "term": "EXCEPT (Oracle: MINUS)",
+    "definition": "차집합",
+    "priority": "high"
+  },
+  {
+    "id": 12,
+    "category": "DB",
+    "subcategory": "파일구조",
+    "term": "순차 접근",
+    "definition": "레코드가 파일에 저장된 순서대로 차례차례 접근, 저장 공간 효율적",
+    "priority": "low"
+  },
+  {
+    "id": 13,
+    "category": "DB",
+    "subcategory": "파일구조",
+    "term": "인덱스 접근",
+    "definition": "레코드의 키값과 주소 포인터를 쌍으로 구성한 자료구조, 검색속도 빠름",
+    "priority": "high"
+  },
+  {
+    "id": 14,
+    "category": "DB",
+    "subcategory": "파일구조",
+    "term": "해싱 접근",
+    "definition": "레코드 키값에 해시 함수 사용, 매우 빠른 접근 방식",
+    "priority": "medium"
+  },
+  {
+    "id": 15,
+    "category": "네트워크/OS",
+    "subcategory": "메모리 페이지 교체",
+    "term": "FIFO (First In First Out)",
+    "definition": "가장 먼저 들어온 페이지를 가장 먼저 내보냄",
+    "priority": "high"
+  },
+  {
+    "id": 16,
+    "category": "네트워크/OS",
+    "subcategory": "메모리 페이지 교체",
+    "term": "LRU (Least Recently Used)",
+    "definition": "가장 최근에 사용되지 않은 페이지를 교체",
+    "priority": "high"
+  },
+  {
+    "id": 17,
+    "category": "네트워크/OS",
+    "subcategory": "메모리 페이지 교체",
+    "term": "LFU (Least Frequently Used)",
+    "definition": "사용 빈도가 가장 낮은 페이지를 교체",
+    "priority": "high"
+  },
+  {
+    "id": 18,
+    "category": "네트워크/OS",
+    "subcategory": "HDLC 프레임",
+    "term": "I(정보) 프레임",
+    "definition": "제어부 시작 비트 0, 데이터 전달 역할",
+    "priority": "high"
+  },
+  {
+    "id": 19,
+    "category": "네트워크/OS",
+    "subcategory": "HDLC 프레임",
+    "term": "S(감시/감독) 프레임",
+    "definition": "제어부 시작 비트 10, 오류/흐름 제어 역할",
+    "priority": "high"
+  },
+  {
+    "id": 20,
+    "category": "네트워크/OS",
+    "subcategory": "HDLC 프레임",
+    "term": "U(비번호) 프레임",
+    "definition": "제어부 시작 비트 11, 링크 동작모드 설정 역할",
+    "priority": "high"
+  },
+  {
+    "id": 21,
+    "category": "네트워크/OS",
+    "subcategory": "HDLC 동작모드",
+    "term": "정규 응답 모드 (NRM)",
+    "definition": "보조국(종국)은 폴 메시지 수신한 경우에만 송신",
+    "priority": "high"
+  },
+  {
+    "id": 22,
+    "category": "네트워크/OS",
+    "subcategory": "HDLC 동작모드",
+    "term": "비동기 응답 모드 (ARM)",
+    "definition": "포인트 투 포인트 불균형 링크에서 사용, 종국은 주국의 허가없이 송신 가능",
+    "priority": "high"
+  },
+  {
+    "id": 23,
+    "category": "네트워크/OS",
+    "subcategory": "HDLC 동작모드",
+    "term": "비동기 균형 모드 (ABM)",
+    "definition": "포인트 투 포인트 균형 링크에서 사용, 혼합국(주국+보조국)끼리 허가 없이 전송 가능",
+    "priority": "high"
+  },
+  {
+    "id": 24,
+    "category": "SW 개발",
+    "subcategory": "테스트 자동화",
+    "term": "테스트 하네스 (Test Harness)",
+    "definition": "SW 도구/프레임워크, 테스트 환경 구축",
+    "priority": "medium"
+  },
+  {
+    "id": 25,
+    "category": "SW 개발",
+    "subcategory": "테스트 자동화",
+    "term": "테스트 드라이버 (Test Driver)",
+    "definition": "상향식 테스트, 하위 모듈 테스트 시 상위 모듈 역할 대신 수행",
+    "priority": "high"
+  },
+  {
+    "id": 26,
+    "category": "SW 개발",
+    "subcategory": "테스트 자동화",
+    "term": "테스트 스텁 (Test Stub)",
+    "definition": "하향식 테스트, 상위 모듈 테스트 시 하위 모듈 역할 대신 수행",
+    "priority": "high"
+  },
+  {
+    "id": 27,
+    "category": "SW 개발",
+    "subcategory": "테스트 자동화",
+    "term": "테스트 케이스 (Test Case)",
+    "definition": "테스트 최소 단위",
+    "priority": "high"
+  },
+  {
+    "id": 28,
+    "category": "SW 개발",
+    "subcategory": "테스트 자동화",
+    "term": "테스트 슈트 (Test Suite)",
+    "definition": "테스트 케이스 집합",
+    "priority": "medium"
+  },
+  {
+    "id": 29,
+    "category": "SW 개발",
+    "subcategory": "테스트 자동화",
+    "term": "테스트 스크립트 (Test Script)",
+    "definition": "테스트 케이스 코드화, 자동화",
+    "priority": "medium"
+  },
+  {
+    "id": 30,
+    "category": "SW 개발",
+    "subcategory": "테스트 자동화",
+    "term": "테스트 시나리오 (Test Scenario)",
+    "definition": "동작 흐름, 스토리, 여러 케이스 묶음",
+    "priority": "medium"
+  },
+  {
+    "id": 31,
+    "category": "SW 설계",
+    "subcategory": "디자인 패턴",
+    "term": "싱글톤 (Singleton)",
+    "definition": "객체(클래스, 인스턴스) 하나만 생성, 어디서든 참조 가능",
+    "priority": "high"
+  },
+  {
+    "id": 32,
+    "category": "SW 설계",
+    "subcategory": "SOLID",
+    "term": "SRP (Single Responsibility Principle)",
+    "definition": "단일 책임 원칙 - 하나의 클래스는 하나의 책임만 가짐",
+    "priority": "high"
+  },
+  {
+    "id": 33,
+    "category": "SW 설계",
+    "subcategory": "SOLID",
+    "term": "OCP (Open-Closed Principle)",
+    "definition": "개방-폐쇄 원칙 - 확장에는 열려있고, 변경에는 닫혀있음",
+    "priority": "high"
+  },
+  {
+    "id": 34,
+    "category": "SW 설계",
+    "subcategory": "SOLID",
+    "term": "LSP (Liskov Substitution Principle)",
+    "definition": "리스코프 치환 원칙 - 서브타입은 기반 타입으로 교체 가능",
+    "priority": "medium"
+  },
+  {
+    "id": 35,
+    "category": "SW 설계",
+    "subcategory": "SOLID",
+    "term": "ISP (Interface Segregation Principle)",
+    "definition": "인터페이스 분리 원칙 - 사용하지 않는 메소드와 의존관계를 맺지 않음",
+    "priority": "high"
+  },
+  {
+    "id": 36,
+    "category": "SW 설계",
+    "subcategory": "SOLID",
+    "term": "DIP (Dependency Inversion Principle)",
+    "definition": "의존성 역전 원칙 - 고수준 모듈은 저수준 모듈에 의존하지 않음",
+    "priority": "medium"
+  },
+  {
+    "id": 37,
+    "category": "SW 설계",
+    "subcategory": "럼바우 객체 모델링",
+    "term": "객체(정보) 모델링 (Object Modeling)",
+    "definition": "객체/ER 다이어그램, 객체 간 관계 표현",
+    "priority": "high"
+  },
+  {
+    "id": 38,
+    "category": "SW 설계",
+    "subcategory": "럼바우 객체 모델링",
+    "term": "동적 모델링 (Dynamic Modeling)",
+    "definition": "상태 다이어그램, 시간/제어 흐름 표현",
+    "priority": "high"
+  },
+  {
+    "id": 39,
+    "category": "SW 설계",
+    "subcategory": "럼바우 객체 모델링",
+    "term": "기능 모델링 (Functional Modeling)",
+    "definition": "자료 흐름도(DFD), 자료 흐름 표현",
+    "priority": "high"
+  },
+  {
+    "id": 40,
+    "category": "SW 설계",
+    "subcategory": "UML 다이어그램",
+    "term": "클래스 다이어그램",
+    "definition": "속성, 메서드 포함, 클래스간 관계 표현 (정적)",
+    "priority": "high"
+  },
+  {
+    "id": 41,
+    "category": "SW 설계",
+    "subcategory": "UML 다이어그램",
+    "term": "패키지 다이어그램",
+    "definition": "폴더 모양, 유스케이스 요소 그룹화 (정적)",
+    "priority": "medium"
+  },
+  {
+    "id": 42,
+    "category": "SW 설계",
+    "subcategory": "UML 다이어그램",
+    "term": "유스케이스 다이어그램",
+    "definition": "사용자 관점 표현 (동적)",
+    "priority": "high"
+  },
+  {
+    "id": 43,
+    "category": "SW 설계",
+    "subcategory": "UML 다이어그램",
+    "term": "시퀀스 다이어그램",
+    "definition": "객체 메시지 + 흐름 표현 (동적)",
+    "priority": "high"
+  },
+  {
+    "id": 44,
+    "category": "SW 설계",
+    "subcategory": "UML 다이어그램",
+    "term": "상태 다이어그램",
+    "definition": "럼바우 동적 모델링 + 상태변화 표현 (동적)",
+    "priority": "medium"
+  },
+  {
+    "id": 45,
+    "category": "SW 설계",
+    "subcategory": "UML 다이어그램",
+    "term": "활동 다이어그램",
+    "definition": "어떤 기능 수행 흐름 표현 (동적)",
+    "priority": "medium"
+  },
+  {
+    "id": 46,
+    "category": "SW 설계",
+    "subcategory": "클래스 다이어그램 관계",
+    "term": "포함/복합 (Composition)",
+    "definition": "강한 마름모(◆, 속 찬), 영구적 포함 관계",
+    "priority": "high"
+  },
+  {
+    "id": 47,
+    "category": "SW 설계",
+    "subcategory": "클래스 다이어그램 관계",
+    "term": "집합 (Aggregation)",
+    "definition": "약한 마름모(◇, 속 빈), 포함되어 있는 관계",
+    "priority": "high"
+  },
+  {
+    "id": 48,
+    "category": "SW 설계",
+    "subcategory": "클래스 다이어그램 관계",
+    "term": "연관 (Association)",
+    "definition": "강한 화살표(실선 →), 서로 관련(연결)된 관계",
+    "priority": "high"
+  },
+  {
+    "id": 49,
+    "category": "SW 설계",
+    "subcategory": "클래스 다이어그램 관계",
+    "term": "의존 (Dependency)",
+    "definition": "약한 화살표(점선), 짧은 시간 동안 연관 유지",
+    "priority": "high"
+  },
+  {
+    "id": 50,
+    "category": "SW 설계",
+    "subcategory": "클래스 다이어그램 관계",
+    "term": "일반화 (Generalization)",
+    "definition": "강한 속 빈 화살표(실선 ─▷), 일반적인지 구체적인지 표현",
+    "priority": "high"
+  },
+  {
+    "id": 51,
+    "category": "SW 설계",
+    "subcategory": "클래스 다이어그램 관계",
+    "term": "실체화 (Realization)",
+    "definition": "약한 속 빈 화살표(점선 --▷), 기능으로 그룹화, 자식 클래스 추상메서드 구현",
+    "priority": "medium"
+  },
+  {
+    "id": 52,
+    "category": "보안",
+    "subcategory": "DoS 공격",
+    "term": "랜드어택 (LAND Attack)",
+    "definition": "출발지와 목적지 IP 주소를 동일하게 위조하여 공격",
+    "priority": "medium"
+  },
+  {
+    "id": 53,
+    "category": "보안",
+    "subcategory": "DoS 공격",
+    "term": "스머프/스머핑 (Smurf, Smurfing)",
+    "definition": "ICMP Echo 패킷을 브로드캐스팅하여 네트워크 마비",
+    "priority": "high"
+  },
+  {
+    "id": 54,
+    "category": "보안",
+    "subcategory": "DoS 공격",
+    "term": "티어드롭 (Tear Drop)",
+    "definition": "IP Fragment 조각의 조립 과정에서 오류를 발생시켜 시스템 마비",
+    "priority": "medium"
+  },
+  {
+    "id": 55,
+    "category": "보안",
+    "subcategory": "DoS 공격",
+    "term": "죽음의 핑 (Ping of Death)",
+    "definition": "과도하게 큰 ICMP 패킷을 전송하여 시스템 마비",
+    "priority": "medium"
+  },
+  {
+    "id": 56,
+    "category": "보안",
+    "subcategory": "DoS 공격",
+    "term": "SYN 플러딩 (SYN Flooding)",
+    "definition": "3-way handshake를 미완료 상태로 방치, SYN 패킷만 대량 전송",
+    "priority": "high"
+  },
+  {
+    "id": 57,
+    "category": "보안",
+    "subcategory": "DoS 공격",
+    "term": "UDP 플러딩 (UDP Flooding)",
+    "definition": "UDP 패킷을 대량 전송하여 응답 불가능한 상태 유발",
+    "priority": "medium"
+  },
+  {
+    "id": 58,
+    "category": "보안",
+    "subcategory": "패스워드 크래킹",
+    "term": "사전 공격 (Dictionary Attack)",
+    "definition": "사전 단어, 자주 사용하는 단어를 대입하여 비밀번호 크랙",
+    "priority": "high"
+  },
+  {
+    "id": 59,
+    "category": "보안",
+    "subcategory": "패스워드 크래킹",
+    "term": "무차별 공격 (Brute-force Attack)",
+    "definition": "모든 문자 조합을 시도하여 비밀번호 크랙",
+    "priority": "high"
+  },
+  {
+    "id": 60,
+    "category": "보안",
+    "subcategory": "패스워드 크래킹",
+    "term": "레인보우 테이블 공격 (Rainbow Table Attack)",
+    "definition": "미리 계산된 해시값 테이블을 탈취하여 활용",
+    "priority": "high"
+  },
+  {
+    "id": 61,
+    "category": "보안",
+    "subcategory": "패스워드 크래킹",
+    "term": "하이브리드 공격 (Hybrid Attack)",
+    "definition": "사전 공격 + 무차별 공격을 결합한 방식",
+    "priority": "medium"
+  },
+  {
+    "id": 62,
+    "category": "보안",
+    "subcategory": "스푸핑",
+    "term": "IP 스푸핑 (IP Spoofing)",
+    "definition": "패킷 출발지 IP 주소를 다른 컴퓨터의 IP 주소로 위조",
+    "priority": "high"
+  },
+  {
+    "id": 63,
+    "category": "보안",
+    "subcategory": "스푸핑",
+    "term": "ARP 스푸핑 (ARP Spoofing)",
+    "definition": "MAC 주소를 변경하여 네트워크 트래픽 가로채기",
+    "priority": "high"
+  },
+  {
+    "id": 64,
+    "category": "보안",
+    "subcategory": "스니핑",
+    "term": "스니퍼 (Sniffer)",
+    "definition": "데이터 패킷을 캡처하는 스니핑 도구",
+    "priority": "medium"
+  },
+  {
+    "id": 65,
+    "category": "보안",
+    "subcategory": "네트워크 공격",
+    "term": "세션 하이재킹 (Session Hijacking)",
+    "definition": "TCP 3-way handshake 완료 후 세션을 가로채는 공격",
+    "priority": "high"
+  },
+  {
+    "id": 66,
+    "category": "보안",
+    "subcategory": "악성 코드",
+    "term": "웜 (Worm)",
+    "definition": "자가 복제, 자율적 전파, 네트워크로 다른 컴퓨터에 전파",
+    "priority": "high"
+  },
+  {
+    "id": 67,
+    "category": "보안",
+    "subcategory": "악성 코드",
+    "term": "바이러스 (Virus)",
+    "definition": "자율적 전파 불가, 프로그램 실행 가능 부분을 변형하여 감염",
+    "priority": "high"
+  },
+  {
+    "id": 68,
+    "category": "보안",
+    "subcategory": "악성 코드",
+    "term": "트로이 목마 (Trojan Horse)",
+    "definition": "정상적인 프로그램으로 위장, 실행 시 악성코드 동작",
+    "priority": "high"
+  },
+  {
+    "id": 69,
+    "category": "보안",
+    "subcategory": "암호 알고리즘 (대칭키)",
+    "term": "DES",
+    "definition": "IBM 개발, 블록 암호화 64비트",
+    "priority": "high"
+  },
+  {
+    "id": 70,
+    "category": "보안",
+    "subcategory": "암호 알고리즘 (대칭키)",
+    "term": "AES",
+    "definition": "DES 성능문제 극복, 블록 암호화 128비트",
+    "priority": "high"
+  },
+  {
+    "id": 71,
+    "category": "보안",
+    "subcategory": "암호 알고리즘 (대칭키)",
+    "term": "SEED",
+    "definition": "KISA 개발, 한국 최초 표준 블록 암호화 알고리즘",
+    "priority": "high"
+  },
+  {
+    "id": 72,
+    "category": "보안",
+    "subcategory": "암호 알고리즘 (대칭키)",
+    "term": "IDEA",
+    "definition": "초기 블록 암호화 알고리즘",
+    "priority": "medium"
+  },
+  {
+    "id": 73,
+    "category": "보안",
+    "subcategory": "암호 알고리즘 (대칭키)",
+    "term": "Skipjack",
+    "definition": "전화기와 같이 음성 암호화에 주로 사용",
+    "priority": "medium"
+  },
+  {
+    "id": 74,
+    "category": "보안",
+    "subcategory": "암호 알고리즘 (비대칭키)",
+    "term": "디피-헬만 (Diffie-Hellman)",
+    "definition": "최초의 공개키 알고리즘, 이산 로그 기반",
+    "priority": "high"
+  },
+  {
+    "id": 75,
+    "category": "보안",
+    "subcategory": "암호 알고리즘 (비대칭키)",
+    "term": "RSA",
+    "definition": "소인수분해 기반 비대칭키 암호 알고리즘",
+    "priority": "high"
+  },
+  {
+    "id": 76,
+    "category": "보안",
+    "subcategory": "암호 알고리즘 (비대칭키)",
+    "term": "ECC",
+    "definition": "RSA 대안, 타원곡선 이산 로그 기반, 짧은 키 길이",
+    "priority": "medium"
+  },
+  {
+    "id": 77,
+    "category": "보안",
+    "subcategory": "암호 알고리즘 (해시)",
+    "term": "MD5",
+    "definition": "무결성 검사에 사용, R.Rivest 개발",
+    "priority": "high"
+  },
+  {
+    "id": 78,
+    "category": "보안",
+    "subcategory": "암호 알고리즘 (해시)",
+    "term": "SHA-1",
+    "definition": "160비트 해시, NSA 개발(1995)",
+    "priority": "high"
+  },
+  {
+    "id": 79,
+    "category": "보안",
+    "subcategory": "암호 알고리즘 (해시)",
+    "term": "SHA-2 (256/384/512)",
+    "definition": "256/384/512비트, AES 대응, NSA 개발(2001)",
+    "priority": "high"
+  },
+  {
+    "id": 80,
+    "category": "보안",
+    "subcategory": "서버 접근 통제",
+    "term": "DAC (임의적 접근 통제)",
+    "definition": "신분/식별자 기반, 사용자가 다른 사용자에게 자신의 판단으로 권한 허용",
+    "priority": "high"
+  },
+  {
+    "id": 81,
+    "category": "보안",
+    "subcategory": "서버 접근 통제",
+    "term": "MAC (강제적 접근 통제)",
+    "definition": "강력한 중앙 통제, 규칙 기반, 주체 접근 권한의 근거",
+    "priority": "high"
+  },
+  {
+    "id": 82,
+    "category": "보안",
+    "subcategory": "서버 접근 통제",
+    "term": "RBAC (역할기반 접근 통제)",
+    "definition": "중앙 관리자가 역할에 기초하여 접근 권한 부여",
+    "priority": "high"
+  },
+  {
+    "id": 83,
+    "category": "보안",
+    "subcategory": "3A",
+    "term": "Authentication (인증)",
+    "definition": "접근시도 가입자를 식별 및 인증",
+    "priority": "high"
+  },
+  {
+    "id": 84,
+    "category": "보안",
+    "subcategory": "3A",
+    "term": "Authorization (권한 부여)",
+    "definition": "어떤 수준의 권한을 허용할지 결정",
+    "priority": "high"
+  },
+  {
+    "id": 85,
+    "category": "보안",
+    "subcategory": "3A",
+    "term": "Accounting (계정 관리)",
+    "definition": "리소스 사용 정보 수집 및 관리",
+    "priority": "high"
+  },
+  {
+    "id": 86,
+    "category": "보안",
+    "subcategory": "인증 기술",
+    "term": "SSO (Single Sign-On)",
+    "definition": "한번 인증으로 여러 컴퓨터 자원 이용 가능, 커버로스 사용",
+    "priority": "high"
+  },
+  {
+    "id": 87,
+    "category": "보안",
+    "subcategory": "인증 기술",
+    "term": "커버로스 (Kerberos)",
+    "definition": "티켓 기반, 대칭키 암호화 기반 인증 프로토콜",
+    "priority": "high"
+  },
+  {
+    "id": 88,
+    "category": "보안",
+    "subcategory": "인증 기술",
+    "term": "OAuth",
+    "definition": "비밀번호를 제공하지 않고 웹사이트 접근 권한 부여 가능",
+    "priority": "high"
+  },
+  {
+    "id": 89,
+    "category": "보안",
+    "subcategory": "인증 기술",
+    "term": "OTP (One-Time Password)",
+    "definition": "일회용 비밀번호, 단방향 해시함수로 생성",
+    "priority": "high"
+  },
+  {
+    "id": 90,
+    "category": "신기술",
+    "subcategory": "SW 아키텍처",
+    "term": "마이크로서비스 아키텍처 (MSA)",
+    "definition": "독립적 서비스, API 통신, 장애 격리, DevOps",
+    "priority": "high"
+  },
+  {
+    "id": 91,
+    "category": "신기술",
+    "subcategory": "SW 아키텍처",
+    "term": "서비스 지향 아키텍처 (SOA)",
+    "definition": "서비스 재사용, 웹 서비스(WSDL, SOAP), ESB",
+    "priority": "medium"
+  },
+  {
+    "id": 92,
+    "category": "신기술",
+    "subcategory": "현실-가상 융합",
+    "term": "CPS (사이버-물리 시스템)",
+    "definition": "현실-가상 상호작용, 제어, 피드백 루프, IoT의 확장",
+    "priority": "medium"
+  },
+  {
+    "id": 93,
+    "category": "신기술",
+    "subcategory": "현실-가상 융합",
+    "term": "디지털 트윈 (Digital Twin)",
+    "definition": "가상 모델, 동기화, 시뮬레이션, 예측, 최적화",
+    "priority": "high"
+  },
+  {
+    "id": 94,
+    "category": "신기술",
+    "subcategory": "현실-가상 융합",
+    "term": "메타버스 (Metaverse)",
+    "definition": "3차원 가상 세계, 아바타, 사회/경제/문화 활동",
+    "priority": "medium"
+  },
+  {
+    "id": 95,
+    "category": "신기술",
+    "subcategory": "네트워크",
+    "term": "MQTT",
+    "definition": "발행/구독 모델, 경량 메시징 프로토콜, IoT 표준",
+    "priority": "high"
+  },
+  {
+    "id": 96,
+    "category": "신기술",
+    "subcategory": "네트워크",
+    "term": "SDN (Software Defined Networking)",
+    "definition": "제어부/데이터부 분리, 중앙 집중 제어, 프로그래머블",
+    "priority": "high"
+  },
+  {
+    "id": 97,
+    "category": "신기술",
+    "subcategory": "네트워크",
+    "term": "NFV (Network Function Virtualization)",
+    "definition": "네트워크 기능 가상화, 범용 하드웨어, 비용 절감",
+    "priority": "medium"
+  },
+  {
+    "id": 98,
+    "category": "신기술",
+    "subcategory": "네트워크",
+    "term": "애드혹 네트워크 (Ad-hoc Network)",
+    "definition": "인프라 없는 통신, 자율적 네트워크 구성, 중앙 제어 장치 없음",
+    "priority": "high"
+  },
+  {
+    "id": 99,
+    "category": "신기술",
+    "subcategory": "네트워크",
+    "term": "비컨 (Beacon)",
+    "definition": "BLE 기반, 70m 통신, 모바일 결제, 위치 인식",
+    "priority": "medium"
+  },
+  {
+    "id": 100,
+    "category": "신기술",
+    "subcategory": "네트워크",
+    "term": "Zing",
+    "definition": "NFC 기반, 키오스크, 기가급 속도, 10cm 이내 초고속 근접 통신",
+    "priority": "medium"
+  },
+  {
+    "id": 101,
+    "category": "신기술",
+    "subcategory": "클라우드",
+    "term": "IaaS",
+    "definition": "서버, 스토리지 같은 시스템 자원을 클라우드 서비스로 제공",
+    "priority": "high"
+  },
+  {
+    "id": 102,
+    "category": "신기술",
+    "subcategory": "클라우드",
+    "term": "PaaS",
+    "definition": "애플리케이션을 개발, 관리할 수 있는 플랫폼을 클라우드 서비스로 제공",
+    "priority": "high"
+  },
+  {
+    "id": 103,
+    "category": "신기술",
+    "subcategory": "클라우드",
+    "term": "SaaS",
+    "definition": "소프트웨어 및 관련 데이터를 클라우드 서비스로 제공",
+    "priority": "high"
+  },
+  {
+    "id": 104,
+    "category": "신기술",
+    "subcategory": "클라우드",
+    "term": "BaaS",
+    "definition": "블록체인 개발 환경을 클라우드로 서비스, 블록체인 기본 인프라를 추상화",
+    "priority": "medium"
+  },
+  {
+    "id": 105,
+    "category": "신기술",
+    "subcategory": "클라우드",
+    "term": "멀티 클라우드 (Multi Cloud)",
+    "definition": "2개 이상 클라우드 사용, 특정 기업 종속 방지(Vendor Lock-in)",
+    "priority": "medium"
+  },
+  {
+    "id": 106,
+    "category": "신기술",
+    "subcategory": "클라우드",
+    "term": "하이퍼바이저 (Hypervisor)",
+    "definition": "가상 머신(VM) 생성/관리, 하드웨어 가상화, Type 1/2",
+    "priority": "high"
+  },
+  {
+    "id": 107,
+    "category": "신기술",
+    "subcategory": "클라우드",
+    "term": "도커 (Docker, 컨테이너)",
+    "definition": "OS 수준 가상화, 이미지, 격리된 실행 환경, 빠른 배포",
+    "priority": "high"
+  },
+  {
+    "id": 108,
+    "category": "신기술",
+    "subcategory": "클라우드",
+    "term": "쿠버네티스 (Kubernetes)",
+    "definition": "컨테이너 오케스트레이션, 자동화된 배포/스케일링/관리",
+    "priority": "high"
+  },
+  {
+    "id": 109,
+    "category": "신기술",
+    "subcategory": "클라우드",
+    "term": "서버리스 컴퓨팅 (Serverless)",
+    "definition": "FaaS, 이벤트 기반, 서버 관리 불필요, 사용량 기반 과금",
+    "priority": "medium"
+  },
+  {
+    "id": 110,
+    "category": "신기술",
+    "subcategory": "DB/빅데이터",
+    "term": "Hadoop",
+    "definition": "분산 처리 프레임워크, HDFS + MapReduce, 에코시스템",
+    "priority": "high"
+  },
+  {
+    "id": 111,
+    "category": "신기술",
+    "subcategory": "DB/빅데이터",
+    "term": "HDFS",
+    "definition": "분산 파일 시스템, 내고장성, Write-Once-Read-Many",
+    "priority": "high"
+  },
+  {
+    "id": 112,
+    "category": "신기술",
+    "subcategory": "DB/빅데이터",
+    "term": "Sqoop",
+    "definition": "RDBMS와 Hadoop 간 데이터 전송, Import/Export",
+    "priority": "medium"
+  },
+  {
+    "id": 113,
+    "category": "신기술",
+    "subcategory": "DB/빅데이터",
+    "term": "데이터 마이닝 (Data Mining)",
+    "definition": "패턴/규칙 발견, 분류, 군집, 연관 분석, 지식 추출",
+    "priority": "high"
+  },
+  {
+    "id": 114,
+    "category": "신기술",
+    "subcategory": "DB/빅데이터",
+    "term": "데이터 웨어하우스 (Data Warehouse)",
+    "definition": "의사결정 지원, 주제 중심, 통합, 시계열, 비휘발성",
+    "priority": "high"
+  },
+  {
+    "id": 115,
+    "category": "신기술",
+    "subcategory": "DB/빅데이터",
+    "term": "데이터 마트 (Data Mart)",
+    "definition": "웨어하우스의 축소판, 특정 부서/주제, 신속한 구축",
+    "priority": "medium"
+  },
+  {
+    "id": 116,
+    "category": "신기술",
+    "subcategory": "DB/빅데이터",
+    "term": "메타데이터 (Metadata)",
+    "definition": "데이터에 대한 데이터, 데이터 관리의 핵심, 데이터 카탈로그",
+    "priority": "high"
+  },
+  {
+    "id": 117,
+    "category": "신기술",
+    "subcategory": "DB/빅데이터",
+    "term": "마이데이터 (MyData)",
+    "definition": "정보 주권, 데이터 이동권, 개인 맞춤형 서비스",
+    "priority": "medium"
+  }
+]
